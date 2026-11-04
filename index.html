@@ -1,99 +1,197 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vladislav Zholudz</title>
-  <meta name="description" content="Vladislav Zholudz, Russian Interview Specialist at Trajecta.org. Swimming champion turned tech professional, ready for high-profile interviews with industry leaders.">
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <script defer src="scripts.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vladislav Zholudz — Full-stack developer</title>
+  <meta name="description" content="Full-stack developer based in Minsk. Founder of Lotos, co-founder of RunStill, 150+ freelance projects. Next.js, TypeScript, Python, PostgreSQL.">
+  <link rel="canonical" href="https://www.zholudz.com/">
+  <link rel="alternate" hreflang="ru" href="https://www.zholudz.com/ru/">
+  <link rel="alternate" hreflang="en" href="https://www.zholudz.com/">
+  <link rel="alternate" hreflang="x-default" href="https://www.zholudz.com/">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Vladislav Zholudz — Full-stack developer">
+  <meta property="og:description" content="I design and ship web products: marketplaces, AI-powered services and Telegram bots.">
+  <meta property="og:url" content="https://www.zholudz.com/">
+  <meta property="og:image" content="https://www.zholudz.com/images/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#F1F0ED">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&amp;family=Inter:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vladislav Zholudz",
+    "alternateName": "Владислав Жолудь",
+    "jobTitle": "Full-stack developer",
+    "url": "https://www.zholudz.com/",
+    "image": "https://www.zholudz.com/images/portrait.jpg",
+    "email": "mailto:vladislav.zholudz@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Minsk", "addressCountry": "BY" },
+    "sameAs": [
+      "https://github.com/LOMAR325",
+      "https://t.me/lomar325",
+      "https://www.linkedin.com/in/%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2-%D0%B6%D0%BE%D0%BB%D1%83%D0%B4%D1%8C-a9597935b"
+    ]
+  }
+  </script>
 </head>
 <body>
-<header class="header">
-  <a href="index.html" class="logo-link">
-    <div class="logo">VZ<span>.</span></div>
-  </a>
-  <nav id="nav" class="nav">
-    <a href="index.html" class="nav-link active">Home</a>
-    <a href="about.html" class="nav-link">Story</a>
-    
-    <a href="experience.html" class="nav-link">Experience</a>
-   
-    <a href="contact.html" class="nav-link">Connect</a>
-  </nav>
-  <div class="header-controls">
-    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-      <span class="theme-icon">🌙</span>
-    </button>
-    <button id="burger" class="burger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
+<div class="wrap">
 
-<main class="hero-section">
-  <div class="hero-content fade">
-    <div class="hero-text">
-      <h1 class="hero-title">
-        <span class="gradient-text">Vladislav Zholudz</span>
-      </h1>
-      <p class="hero-subtitle">
-        A competitive spirit with a tech-savvy mindset. From swimming lanes to coding, from launching projects to building a global network — I combine consistency, leadership, and strategic action to achieve ambitious goals. Currently focused on personal growth and business development.
-      </p>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-number">$1M</span>
-          <span class="stat-label">Target by 30</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">8 Years</span>
-          <span class="stat-label">Competative Swimming</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">5 Years</span>
-          <span class="stat-label">C++ & Full-stack</span>
-        </div>
-      </div>
-      <div class="hero-actions">
-        <a href="about.html" class="btn btn-primary" id="mb-num">
-          <span>Explore My Story</span>
-          <span class="btn-icon">→</span>
-        </a>
-        <a href="contact.html" class="btn btn-outline">
-          <span>Get in Touch</span>
-        </a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="profile-card">
-        <img src="images/profile.jpg" alt="Vladislav Zholudz - Professional Portrait" class="profile-image" />
-        
-      </div>
-      <div class="floating-elements">
-        <div class="floating-card card-1">
-          <span class="card-icon">💻</span>
-          <span>Developer</span>
-        </div>
-        <div class="floating-card card-2">
-          <span class="card-icon">🏆</span>
-          <span>Award Winner</span>
-        </div>
-        <div class="floating-card card-3">
-          <span class="card-icon">🌐</span>
-          <span>Global Vision</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</main>
+  <header class="header">
+    <a class="brand" href="/">Vladislav Zholudz</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#path">Path</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav class="lang" aria-label="Language">
+      <span class="lang__item" aria-current="true">EN</span>
+      <a class="lang__item" href="/ru/" hreflang="ru" lang="ru">RU</a>
+    </nav>
+  </header>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-bottom">
-      <p>© <span id="year"></span> Vladislav Zholudz. All rights reserved.</p>
-    </div>
-  </div>
-</footer>
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <h1>Vladislav<br>Zholudz</h1>
+        <p class="hero__lead">Full-stack developer. I design and ship web products: marketplaces, AI-powered services and Telegram bots.</p>
+        <ul class="facts">
+          <li>Minsk</li>
+          <li>150+ freelance projects</li>
+          <li>Co-founder of RunStill</li>
+          <li>Founder of Lotos</li>
+        </ul>
+      </div>
+      <div class="hero__photo">
+        <img src="/images/portrait.jpg" width="960" height="1280" alt="Vladislav Zholudz" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section__label">
+        <h2 id="about-title"><span class="section__num">01</span><span>About</span></h2>
+      </div>
+      <div class="section__body prose">
+        <p>I work in TypeScript and Python: React and Next.js on the front end, Node.js and FastAPI on the back end, PostgreSQL for data. I take projects all the way to production — Docker, VPS, Cloudflare.</p>
+        <p>I've been freelancing for two years and have delivered more than 150 projects. I founded Lotos, a B2B plant marketplace for the Belarusian landscaping industry, and I'm growing RunStill as a co-founder.</p>
+        <p>I got into programming through C++ olympiads. Eight years of competitive swimming; these days, boxing.</p>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section__label">
+        <h2 id="work-title"><span class="section__num">02</span><span>Work</span></h2>
+      </div>
+      <div class="section__body rows">
+
+        <article class="project">
+          <h3 class="project__name"><a href="https://lotosmarket.by">Lotos</a></h3>
+          <div class="project__body">
+            <p class="project__desc">A B2B plant marketplace for the Belarusian landscaping industry. A buyer uploads a planting list, AI parses it, and the platform sends a tender to nurseries and collects their offers into one comparison table. Nursery stock catalogue, cart, open and closed tenders, Telegram bot.</p>
+            <p class="project__tech">Next.js · TypeScript · PostgreSQL · Prisma · LLM · Docker</p>
+          </div>
+          <p class="project__meta">Founder<br>2026<br><a href="https://lotosmarket.by">lotosmarket.by ↗</a></p>
+        </article>
+
+        <article class="project">
+          <h3 class="project__name"><a href="https://runstill.com">RunStill</a></h3>
+          <div class="project__body">
+            <p class="project__desc">A creative AI studio: text, image, video and voice generation in one workspace. Pipelines are built on a canvas; models are connected through the OpenRouter aggregator.</p>
+            <p class="project__tech">React · FastAPI · PostgreSQL · Redis · Cloudflare R2</p>
+          </div>
+          <p class="project__meta">Co-founder<br><a href="https://runstill.com">runstill.com ↗</a></p>
+        </article>
+
+        <article class="project">
+          <h3 class="project__name"><a href="https://ekfix.us">EK Global</a></h3>
+          <div class="project__body">
+            <p class="project__desc">Website for an appliance repair company in Charlotte, NC. Separate sections for businesses and homes, 12 service pages, city pages, reviews from the Google Places API, online booking. Migrated from a static site to Next.js.</p>
+            <p class="project__tech">Next.js · React · TypeScript · zod · Vitest</p>
+          </div>
+          <p class="project__meta">Client, USA<br><a href="https://ekfix.us">ekfix.us ↗</a></p>
+        </article>
+
+        <article class="project">
+          <h3 class="project__name"><a href="https://alkrona.by">Alkrona</a></h3>
+          <div class="project__body">
+            <p class="project__desc">Website for an ornamental plant nursery near Minsk: a custom WordPress theme, a catalogue filtered by type, height, pot size and price, and a planting and care guide.</p>
+            <p class="project__tech">WordPress · PHP · JavaScript</p>
+          </div>
+          <p class="project__meta">Website<br><a href="https://alkrona.by">alkrona.by ↗</a></p>
+        </article>
+
+        <article class="project">
+          <h3 class="project__name">Telegram bots</h3>
+          <div class="project__body">
+            <p class="project__desc">Monitoring and notification bots: they watch for available tickets, new listings and other changes, and report them in Telegram right away.</p>
+            <p class="project__tech">Python · aiogram · Telegram Bot API</p>
+          </div>
+          <p class="project__meta">Automation</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section" id="path" aria-labelledby="path-title">
+      <div class="section__label">
+        <h2 id="path-title"><span class="section__num">03</span><span>Path</span></h2>
+      </div>
+      <div class="section__body rows">
+        <div class="line"><span class="line__key">2014</span><span class="line__value">Swimming — eight years of competitions.</span></div>
+        <div class="line"><span class="line__key">School</span><span class="line__value">Olympiad programming in C++.</span></div>
+        <div class="line"><span class="line__key">2023</span><span class="line__value">Minsk, BSTU. Switched from C++ to the web.</span></div>
+        <div class="line"><span class="line__key">2024</span><span class="line__value">Freelancing: more than 150 projects in two years.</span></div>
+        <div class="line"><span class="line__key line__key--now">2026</span><span class="line__value">Lotos and RunStill.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-title">
+      <div class="section__label">
+        <h2 id="stack-title"><span class="section__num">04</span><span>Stack</span></h2>
+      </div>
+      <div class="section__body rows">
+        <div class="line line--stack"><span class="line__key">Front end</span><span class="line__value">React, Next.js, TypeScript, Tailwind CSS</span></div>
+        <div class="line line--stack"><span class="line__key">Back end</span><span class="line__value">Node.js, FastAPI, PHP, Prisma</span></div>
+        <div class="line line--stack"><span class="line__key">Data</span><span class="line__value">PostgreSQL, MySQL, Redis</span></div>
+        <div class="line line--stack"><span class="line__key">Infrastructure</span><span class="line__value">Docker, VPS, Cloudflare</span></div>
+        <div class="line line--stack"><span class="line__key">Also</span><span class="line__value">Python, C++, C#, Telegram Bot API, LLM APIs</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section__label">
+        <h2 id="contact-title"><span class="section__num">05</span><span>Contact</span></h2>
+      </div>
+      <div class="section__body rows">
+        <a class="contact" href="https://t.me/lomar325"><span class="contact__name">Telegram</span><span class="contact__value">@lomar325 ↗</span></a>
+        <a class="contact" href="mailto:vladislav.zholudz@gmail.com"><span class="contact__name">Email</span><span class="contact__value">vladislav.zholudz@gmail.com ↗</span></a>
+        <a class="contact" href="https://www.linkedin.com/in/%D0%B2%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2-%D0%B6%D0%BE%D0%BB%D1%83%D0%B4%D1%8C-a9597935b"><span class="contact__name">LinkedIn</span><span class="contact__value">Vladislav Zholudz ↗</span></a>
+        <a class="contact" href="https://github.com/LOMAR325"><span class="contact__name">GitHub</span><span class="contact__value">LOMAR325 ↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Vladislav Zholudz</span>
+    <span>Minsk</span>
+  </footer>
+
+</div>
 </body>
 </html>
